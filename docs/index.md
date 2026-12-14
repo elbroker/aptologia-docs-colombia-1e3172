@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (836 estudios)
+# Estudios de vivienda: Colombia — Aptología (837 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -805,6 +805,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bucaramanga (Colombia) vs Vila Real de Santo António (Portugal): Vila Real de Santo António (Portugal) es 4,2 veces más cara en dólares (diciembre de 2](comparar-venta-bucaramanga-co-vs-vila-real-de-santo-antonio-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-vila-real-de-santo-antonio-pt>
 - [Venta en Cali (Colombia) vs Pilar (Argentina): Pilar (Argentina) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-pilar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-pilar-ar>
 - [Venta en Cali (Colombia) vs Puerto Varas (Chile): Puerto Varas (Chile) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-puerto-varas-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-puerto-varas-cl>
+- [Venta en Cali (Colombia) vs Saint-Nazaire (Francia): Saint-Nazaire (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-saint-nazaire-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-saint-nazaire-fr>
 - [Venta en Cali (Colombia) vs San Alberto (Argentina): Cali (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-san-alberto-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-san-alberto-ar>
 - [Venta en Cali (Colombia) vs São Vicente (Portugal): São Vicente (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-sao-vicente-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-sao-vicente-pt>
 - [Venta en Cali (Colombia) vs Tandil (Argentina): Cali (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-tandil-ar>
